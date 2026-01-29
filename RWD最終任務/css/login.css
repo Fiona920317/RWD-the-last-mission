@@ -1,0 +1,82 @@
+.content{
+    background: #efe9e7;
+    color:#3d1101;
+    line-height: 1.3;
+    padding:1rem;
+}
+.content-title{
+    text-align: center;
+    margin-bottom: 30px;
+}
+.content-title h2{
+    font-size: 50px;
+    font-weight: 1000;
+    padding-top: 30px;
+}
+.content-title p{
+    font-size: 20px;
+    font-weight: 500;
+}
+.logIn-form{
+    margin: 0 auto;
+    width: 300px;
+    padding: 20px;
+    border-top: #ff5e45 solid 3px;
+    box-shadow: 3px 3px 5px gray;
+}
+.logIn-form h2{
+    font-size: 16px;
+    font-weight: bolder;
+    text-align: center;
+    margin-bottom: 20px;
+}
+.logIn-form div{
+    margin-bottom: 1rem;
+}
+.logIn-form div input{
+    max-width: 100%;
+    width: 100%;
+    padding:5px;
+}
+::placeholder {
+    color: rgba(255, 255, 255, 0.5);
+}
+.logIn-form div a{
+    font-size: 14px;
+    color: #fe5f46;
+}
+.reg-or-submit{
+    display: flex;
+    justify-content: space-between;
+}
+.reg-or-submit .reg{
+    color:white;
+    background-color: #9b9796;
+    font-size: 16px;
+    width: 48%;
+}
+.reg-or-submit .submit{
+    color:white;
+    background-color: #f56c23;
+    font-size: 16px;
+    width: 48%;
+}
+/*以下為RWD*/
+@media (max-width:767px) {
+    .content-title h2{
+    font-size: 30px;
+    font-weight: 1000;
+    padding-top: 20px;
+}
+.content-title p{
+    font-size: 16px;
+    font-weight: 500;
+}
+.logIn-form{
+    margin: 0 auto;
+    width: 250px;
+    padding: 15px;
+    border-top: #ff5e45 solid 3px;
+    box-shadow: 3px 3px 5px gray;
+}
+}

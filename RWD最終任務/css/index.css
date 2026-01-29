@@ -1,0 +1,238 @@
+/*以下從content開始打*/
+.content{
+    max-width: 1000px;
+    width: 100%;
+    margin: 0 auto;
+    background-color: #f6f4f3;
+}
+/*以下是content第一欄，feature*/
+.feature{
+    background-color: #efe9e7;
+    color: #3d1101;
+    padding: 20px;
+}
+.feature h2{
+    text-align: center;
+    font-size: 18px;
+    line-height: 1.5rem;
+}
+.feature ul{
+    display: flex;
+    gap: 2%;
+}
+.feature ul li{
+    width: 32%;
+    padding: 20px;
+}
+.feature-title{
+    text-align: center;
+}
+.feature-title img{
+    border-radius: 100%;
+    max-width: 100%;
+}
+.feature-title h3{
+    padding: 1rem 0;
+}
+/*以下是content第二欄，chef*/
+.chef{
+    margin: 0 auto;
+    background-color: #3d1101;
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 0 1.5rem;
+}
+.chef img{
+    width: 50%;
+}
+.chef-intro{
+    width: 50%;
+    line-height: 1.3;
+    padding: 0 1.5rem;
+}
+.chef-intro h3{
+    padding: 1.5rem 0;
+}
+.chef-intro p{
+    margin-bottom: 2rem;
+}
+/*以下是content第三欄，feedback*/
+.feedback{
+    color:#3d1101;
+    background-color: #efe9e7;
+}
+.feedback h2{
+    font-size: 24px;
+    text-align: center;
+    padding: 40px;
+}
+.feedback ul{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+.feedback ul li{
+    width: 30%;
+    display: flex;
+}
+.feedback ul li img{
+    width: 20%;
+    height: 20%;
+    border-radius: 100%;
+}
+.feedback-content{
+    width: 80%;
+    padding: 0 1.5rem;
+    padding-bottom: 20px;
+}
+.feedback-content h3{
+    padding: 10% 0;
+}
+.feedback-content p{
+    line-height: 1.3;
+}
+.feedback-content p span{
+    display: block;
+    text-align: right;
+}
+/*以下是content第四欄，location*/
+.location{
+    background-color: #f6f4f3;
+    color: #3d1101;
+    padding: 30px;
+    padding-bottom: 0;
+}
+.location h2{
+    font-size: 24px;
+    line-height: 1.3;
+    text-align: center;
+    padding-bottom: 30px;
+}
+.location div{
+    display: flex;
+    align-items: center;
+}
+.location img{
+    width: 50%;
+}
+.location form{
+    width: 50%;
+    padding: 3%;
+    line-height: 1.3;
+}
+.location label{
+    display: inline-block;
+    margin: 2% 0;
+}
+.location input{
+    width: 100%;
+    max-width: 100%;
+    height: 34px;
+    padding: 3px;
+}
+.location .yes-or-no input{
+    width: 15px;
+    display: inline;
+    margin-right: 30px;
+}
+.location .cancel-or-submit{
+    display: flex;
+    justify-content: right;
+    gap:3%;
+}    
+.cancel-or-submit .btn-cancel,.cancel-or-submit .btn-submit{
+    width: 70px;
+    height: 30px;
+    color:white;
+    border-radius: 5px;
+}
+.btn-cancel{
+    background: #a09e9e;
+}
+.btn-submit{
+    background: #f56c23;
+}
+/*以下是回到頂部的按鈕*/
+.btn-area{
+    background: #f6f4f3;
+}
+.toTop-arrow {
+	width: 3.5rem;
+	height: 3.5rem;
+	padding: 0;
+	margin: 0;
+	border-radius: 33%;
+	opacity: 0.6;
+	background: #1c0800;
+	cursor: pointer;
+	position:fixed;
+	right: 1rem;
+	bottom: 1rem;
+	display: none;
+}
+.toTop-arrow::before, .toTop-arrow::after {
+	width: 31px;
+	height: 7px;
+	border-radius: 3px;
+	background: #f6f4f3;
+	position: absolute;
+	content: "";
+}
+.toTop-arrow::before {
+	transform: rotate(-45deg) translate(0, -50%);
+	left: 0.4rem;
+}
+.toTop-arrow::after {
+	transform: rotate(45deg) translate(0, -50%);
+	right: 0.4rem;
+}
+.toTop-arrow:focus {outline: none;}
+.toTop-arrow {
+    position:sticky;
+	left:100%;
+}
+/*以下是RWD的設定*/
+@media (max-width: 768px){
+    .feature li p{
+        font-size: 14px;
+    }
+    .feedback-content{
+        font-size: 14px;
+    }
+}
+@media (max-width: 767px) {
+    .feature ul{
+        flex-wrap: wrap;
+    }
+    .feature ul li{
+        width: 100%;
+    }
+    .chef{
+        flex-wrap: wrap;
+        padding: 0;
+    }
+    .chef img{
+        width: 100%;
+        max-width: 100%;
+    }
+    .chef-intro{
+        width: 100%;
+    }
+    .feedback ul{
+        flex-wrap: wrap;
+    }
+    .feedback ul li{
+        width: 100%;
+    }
+    .location div{
+        flex-wrap: wrap;
+    }
+    .location img{
+        width: 100%;
+    }
+    .location form{
+        width: 100%;
+    }
+}
